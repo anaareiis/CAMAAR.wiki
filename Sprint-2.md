@@ -3,7 +3,7 @@
 > Para informações sobre a equipe, papéis ágeis e política de branching, consulte a página [Sprint 1](Sprint-1).
 
 **Branch de entrega:** `sprint-2`
-**Prazo:** 09/06/2026
+**Prazo:** 16/06/2026
 
 ---
 
