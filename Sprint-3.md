@@ -67,89 +67,168 @@ As funcionalidades implementadas nas sprints anteriores foram mantidas, garantin
 
 ---
 
-# Métricas de Qualidade
-
-## Complexidade Ciclomática (Saikuro)
-
-| Métrica | Valor |
-|----------|-------|
-| Maior complexidade antes da refatoração | **X** |
-| Maior complexidade após a refatoração | **X** |
-| Quantidade de métodos acima do limite | **X** |
-| Limite estabelecido | **< 10** |
-
-**Análise:**  
-Após a execução do Saikuro, foram identificados **X** métodos com complexidade ciclomática superior ao recomendado. Após a refatoração, todos os métodos passaram a apresentar complexidade inferior a 10.
-
----
-
-## ABC Score (RubyCritic)
+# Métricas de Qualidade - Ana Luísa Reis Nascente
+#### Complexidade Ciclomática e ABC Score (RubyCritic)
 
 | Métrica | Valor |
-|----------|-------|
-| Maior ABC Score antes da refatoração | **X** |
-| Maior ABC Score após a refatoração | **X** |
-| Quantidade de métodos refatorados | **X** |
-| Limite estabelecido | **< 20** |
+| :--- | :--- |
+| Maior ABC Score antes da refatoração | [Valor numérico] |
+| Maior ABC Score após a refatoração | [Valor numérico] |
+| Quantidade de métodos refatorados | [Quantidade ou descrição, ex: 2 métodos divididos] |
+| Limite estabelecido | < 20 |
 
-**Análise:**  
-Os métodos com maior ABC Score foram reorganizados por meio da separação de responsabilidades e extração de métodos auxiliares, reduzindo sua complexidade.
+**Análise:**
+[Escreva uma breve análise explicando qual era o método problemático, por que a nota estava alta e qual foi a solução aplicada (ex: Extract Method) para baixar a nota.]
 
----
-
-## Cobertura de Testes (SimpleCov)
+#### Cobertura de Testes (SimpleCov)
 
 | Componente | Cobertura |
-|------------|-----------|
-| Models | **X%** |
-| Controllers | **X%** |
-| Cobertura total | **X%** |
+| :--- | :--- |
+| Models (`[nomes_dos_arquivos.rb]`) | [Valor]% |
+| Controllers (`[nomes_dos_arquivos.rb]`) | [Valor]% |
 
-**Análise:**  
-Após a execução do SimpleCov, os componentes implementados pelo grupo atingiram cobertura superior a 90%.
+**Análise:**
+[Breve parágrafo informando se a cobertura de testes atingiu a meta exigida de >90%.]
 
----
-
-## Happy Path e Sad Path
+#### Happy Path e Sad Path
 
 | Item | Situação |
-|------|----------|
-| Happy Path | ✔ |
-| Sad Path | ✔ |
-| Total de cenários executados | **X** |
+| :--- | :--- |
+| Happy Path | [ ✔ ou ✖ ] |
+| Sad Path | [ ✔ ou ✖ ] |
 
-Todos os cenários de teste possuem caminhos de sucesso (**Happy Path**) e caminhos de erro (**Sad Path**), garantindo o comportamento esperado tanto para entradas válidas quanto inválidas.
+Todos os cenários de teste abrangem caminhos de sucesso e caminhos de erro, validando o comportamento esperado do sistema. As features originais do Cucumber foram mantidas e executadas com sucesso, garantindo a ausência de regressões.
 
----
-
-## Documentação (RDoc)
+#### Documentação (RDoc)
 
 | Item | Valor |
-|------|-------|
-| Métodos documentados | **X** |
-| Controllers documentados | **X** |
-| Models documentados | **X** |
-| Services documentados | **X** |
+| :--- | :--- |
+| Métodos documentados | [Valor] |
+| Controllers documentados | [Valor] |
+| Models documentados | [Valor] |
 
-Todos os métodos implementados pelo grupo receberam documentação contendo:
+Todos os métodos implementados ou modificados receberam documentação estruturada contendo:
+* Descrição técnica da operação;
+* Parâmetros e argumentos recebidos;
+* Valor de retorno esperado;
+* Possíveis efeitos colaterais na base de dados ou na sessão.
 
-- Descrição do método;
-- Parâmetros recebidos;
-- Valor de retorno;
-- Possíveis efeitos colaterais.
-
----
-
-# Comparação Antes × Depois
+#### Comparação Antes × Depois
 
 | Item | Antes | Depois |
-|------|--------|---------|
-| Complexidade ciclomática máxima | **X** | **X** |
-| ABC Score máximo | **X** | **X** |
-| Cobertura dos testes | **X%** | **X%** |
-| Métodos documentados | **X** | **X** |
+| :--- | :--- | :--- |
+| ABC Score máximo | [Valor] | [Valor] |
+| Cobertura dos testes | [Valor]% | [Valor]% |
+| Métodos documentados | [Valor] | [Valor] |
 
----
+# Métricas de Qualidade - Gabriel
+#### Complexidade Ciclomática e ABC Score (RubyCritic)
+
+| Métrica | Valor |
+| :--- | :--- |
+| Maior ABC Score antes da refatoração | [Valor numérico] |
+| Maior ABC Score após a refatoração | [Valor numérico] |
+| Quantidade de métodos refatorados | [Quantidade ou descrição, ex: 2 métodos divididos] |
+| Limite estabelecido | < 20 |
+
+**Análise:**
+[Escreva uma breve análise explicando qual era o método problemático, por que a nota estava alta e qual foi a solução aplicada (ex: Extract Method) para baixar a nota.]
+
+#### Cobertura de Testes (SimpleCov)
+
+| Componente | Cobertura |
+| :--- | :--- |
+| Models (`[nomes_dos_arquivos.rb]`) | [Valor]% |
+| Controllers (`[nomes_dos_arquivos.rb]`) | [Valor]% |
+
+**Análise:**
+[Breve parágrafo informando se a cobertura de testes atingiu a meta exigida de >90%.]
+
+#### Happy Path e Sad Path
+
+| Item | Situação |
+| :--- | :--- |
+| Happy Path | [ ✔ ou ✖ ] |
+| Sad Path | [ ✔ ou ✖ ] |
+
+Todos os cenários de teste abrangem caminhos de sucesso e caminhos de erro, validando o comportamento esperado do sistema. As features originais do Cucumber foram mantidas e executadas com sucesso, garantindo a ausência de regressões.
+
+#### Documentação (RDoc)
+
+| Item | Valor |
+| :--- | :--- |
+| Métodos documentados | [Valor] |
+| Controllers documentados | [Valor] |
+| Models documentados | [Valor] |
+
+Todos os métodos implementados ou modificados receberam documentação estruturada contendo:
+* Descrição técnica da operação;
+* Parâmetros e argumentos recebidos;
+* Valor de retorno esperado;
+* Possíveis efeitos colaterais na base de dados ou na sessão.
+
+#### Comparação Antes × Depois
+
+| Item | Antes | Depois |
+| :--- | :--- | :--- |
+| ABC Score máximo | [Valor] | [Valor] |
+| Cobertura dos testes | [Valor]% | [Valor]% |
+| Métodos documentados | [Valor] | [Valor] |
+
+# Métricas de Qualidade - Arthur
+#### Complexidade Ciclomática e ABC Score (RubyCritic)
+
+| Métrica | Valor |
+| :--- | :--- |
+| Maior ABC Score antes da refatoração | [Valor numérico] |
+| Maior ABC Score após a refatoração | [Valor numérico] |
+| Quantidade de métodos refatorados | [Quantidade ou descrição, ex: 2 métodos divididos] |
+| Limite estabelecido | < 20 |
+
+**Análise:**
+[Escreva uma breve análise explicando qual era o método problemático, por que a nota estava alta e qual foi a solução aplicada (ex: Extract Method) para baixar a nota.]
+
+#### Cobertura de Testes (SimpleCov)
+
+| Componente | Cobertura |
+| :--- | :--- |
+| Models (`[nomes_dos_arquivos.rb]`) | [Valor]% |
+| Controllers (`[nomes_dos_arquivos.rb]`) | [Valor]% |
+
+**Análise:**
+[Breve parágrafo informando se a cobertura de testes atingiu a meta exigida de >90%.]
+
+#### Happy Path e Sad Path
+
+| Item | Situação |
+| :--- | :--- |
+| Happy Path | [ ✔ ou ✖ ] |
+| Sad Path | [ ✔ ou ✖ ] |
+
+Todos os cenários de teste abrangem caminhos de sucesso e caminhos de erro, validando o comportamento esperado do sistema. As features originais do Cucumber foram mantidas e executadas com sucesso, garantindo a ausência de regressões.
+
+#### Documentação (RDoc)
+
+| Item | Valor |
+| :--- | :--- |
+| Métodos documentados | [Valor] |
+| Controllers documentados | [Valor] |
+| Models documentados | [Valor] |
+
+Todos os métodos implementados ou modificados receberam documentação estruturada contendo:
+* Descrição técnica da operação;
+* Parâmetros e argumentos recebidos;
+* Valor de retorno esperado;
+* Possíveis efeitos colaterais na base de dados ou na sessão.
+
+#### Comparação Antes × Depois
+
+| Item | Antes | Depois |
+| :--- | :--- | :--- |
+| ABC Score máximo | [Valor] | [Valor] |
+| Cobertura dos testes | [Valor]% | [Valor]% |
+| Métodos documentados | [Valor] | [Valor] |
+
 # Métricas de Qualidade - Maria Luiza Rodrigues
 #### Complexidade Ciclomática e ABC Score (RubyCritic)
 
