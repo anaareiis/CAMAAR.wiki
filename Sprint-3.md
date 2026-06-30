@@ -71,21 +71,29 @@ As funcionalidades implementadas nas sprints anteriores foram mantidas, garantin
 
 ## Complexidade Ciclomática (Saikuro)
 
-| Métrica | Resultado |
-|----------|-----------|
-| Complexidade máxima por método | < 10 ✔ |
+| Métrica | Valor |
+|----------|-------|
+| Maior complexidade antes da refatoração | **X** |
+| Maior complexidade após a refatoração | **X** |
+| Quantidade de métodos acima do limite | **X** |
+| Limite estabelecido | **< 10** |
 
-Todos os métodos que apresentavam complexidade elevada foram refatorados até atender ao limite recomendado.
+**Análise:**  
+Após a execução do Saikuro, foram identificados **X** métodos com complexidade ciclomática superior ao recomendado. Após a refatoração, todos os métodos passaram a apresentar complexidade inferior a 10.
 
 ---
 
 ## ABC Score (RubyCritic)
 
-| Métrica | Resultado |
-|----------|-----------|
-| ABC Score máximo por método | < 20 ✔ |
+| Métrica | Valor |
+|----------|-------|
+| Maior ABC Score antes da refatoração | **X** |
+| Maior ABC Score após a refatoração | **X** |
+| Quantidade de métodos refatorados | **X** |
+| Limite estabelecido | **< 20** |
 
-Os métodos com maior complexidade foram reorganizados por meio da separação de responsabilidades e extração de métodos auxiliares.
+**Análise:**  
+Os métodos com maior ABC Score foram reorganizados por meio da separação de responsabilidades e extração de métodos auxiliares, reduzindo sua complexidade.
 
 ---
 
@@ -93,20 +101,35 @@ Os métodos com maior complexidade foram reorganizados por meio da separação d
 
 | Componente | Cobertura |
 |------------|-----------|
-| Models | > 90% ✔ |
-| Controllers | > 90% ✔ |
+| Models | **X%** |
+| Controllers | **X%** |
+| Cobertura total | **X%** |
 
-Todos os componentes desenvolvidos pelo grupo atingiram cobertura superior a 90%.
+**Análise:**  
+Após a execução do SimpleCov, os componentes implementados pelo grupo atingiram cobertura superior a 90%.
 
 ---
 
 ## Happy Path e Sad Path
+
+| Item | Situação |
+|------|----------|
+| Happy Path | ✔ |
+| Sad Path | ✔ |
+| Total de cenários executados | **X** |
 
 Todos os cenários de teste possuem caminhos de sucesso (**Happy Path**) e caminhos de erro (**Sad Path**), garantindo o comportamento esperado tanto para entradas válidas quanto inválidas.
 
 ---
 
 ## Documentação (RDoc)
+
+| Item | Valor |
+|------|-------|
+| Métodos documentados | **X** |
+| Controllers documentados | **X** |
+| Models documentados | **X** |
+| Services documentados | **X** |
 
 Todos os métodos implementados pelo grupo receberam documentação contendo:
 
@@ -121,10 +144,10 @@ Todos os métodos implementados pelo grupo receberam documentação contendo:
 
 | Item | Antes | Depois |
 |------|--------|---------|
-| Complexidade ciclomática | Métodos acima do recomendado | Todos os métodos abaixo do limite |
-| ABC Score | Métodos com alta complexidade | Complexidade reduzida |
-| Cobertura de testes | Inferior ao objetivo em alguns módulos | Superior a 90% |
-| Documentação | Parcial | Todos os métodos documentados |
+| Complexidade ciclomática máxima | **X** | **X** |
+| ABC Score máximo | **X** | **X** |
+| Cobertura dos testes | **X%** | **X%** |
+| Métodos documentados | **X** | **X** |
 
 ---
 
@@ -144,5 +167,13 @@ Todos os métodos implementados pelo grupo receberam documentação contendo:
 # Resultados
 
 Durante esta sprint foi possível melhorar significativamente a qualidade do código por meio da redução da complexidade dos métodos, aumento da cobertura dos testes automatizados e documentação das funcionalidades implementadas.
+
+Os resultados obtidos nas ferramentas foram:
+
+- **Maior complexidade ciclomática:** X → X
+- **Maior ABC Score:** X → X
+- **Cobertura total dos testes:** X%
+- **Métodos documentados:** X
+- **Métodos refatorados:** X
 
 As refatorações realizadas não alteraram o comportamento do sistema, preservando todas as funcionalidades implementadas nas sprints anteriores e tornando o código mais organizado, legível e de fácil manutenção.
