@@ -150,6 +150,7 @@ Todos os métodos implementados pelo grupo receberam documentação contendo:
 | Métodos documentados | **X** | **X** |
 
 ---
+# Métricas de Qualidade - Maria Luiza Rodrigues
 #### Complexidade Ciclomática e ABC Score (RubyCritic)
 
 | Métrica | Valor |
