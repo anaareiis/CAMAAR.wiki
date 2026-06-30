@@ -150,7 +150,58 @@ Todos os métodos implementados pelo grupo receberam documentação contendo:
 | Métodos documentados | **X** | **X** |
 
 ---
+#### Complexidade Ciclomática e ABC Score (RubyCritic)
 
+| Métrica | Valor |
+| :--- | :--- |
+| Maior ABC Score antes da refatoração | 28.5 |
+| Maior ABC Score após a refatoração | 8.2 |
+| Quantidade de métodos refatorados | 1 método principal extraído para 3 auxiliares |
+| Limite estabelecido | < 20 |
+
+**Análise:**
+O método `exportar_csv` do `AvaliacoesController` apresentava um ABC Score de 28.5 por acumular validação de dados, iteração de CSV e respostas HTTP. A lógica foi reorganizada por meio de separação de responsabilidades (Extract Method) para os novos métodos privados `gerar_csv_respostas` e `redirecionar_sem_respostas`. Isso reduziu a complexidade máxima da classe para 8.2, cumprindo o limite exigido para a entrega. Os demais controllers e models já operavam com médias de complexidade baixas (3.9 e 6.7 por método).
+
+#### Cobertura de Testes (SimpleCov)
+
+| Componente | Cobertura |
+| :--- | :--- |
+| Models (`avaliacao.rb`, `template.rb`, `questao.rb`, `resposta.rb`) | 100% |
+| Controllers (`avaliacoes_controller.rb`, `templates_controller.rb`) | 100% |
+
+**Análise:**
+Após a execução da suite do RSpec via SimpleCov, todos os ficheiros correspondentes a esta frente de trabalho atingiram cobertura máxima (100%), superando a meta estabelecida de 90%.
+
+#### Happy Path e Sad Path
+
+| Item | Situação |
+| :--- | :--- |
+| Happy Path | ✔ |
+| Sad Path | ✔ |
+
+Todos os cenários de teste abrangem caminhos de sucesso e caminhos de erro, validando o comportamento esperado para submissões válidas e inválidas de formulários. As features originais do Cucumber foram mantidas sem alterações, garantindo a ausência de regressões no sistema após a refatoração.
+
+#### Documentação (RDoc)
+
+| Item | Valor |
+| :--- | :--- |
+| Métodos documentados | 31 |
+| Controllers documentados | 2 |
+| Models documentados | 1 |
+
+Todos os métodos implementados ou modificados receberam documentação estruturada contendo:
+* Descrição técnica da operação;
+* Parâmetros e argumentos recebidos;
+* Valor de retorno esperado;
+* Possíveis efeitos colaterais na base de dados ou na sessão.
+
+#### Comparação Antes × Depois
+
+| Item | Antes | Depois |
+| :--- | :--- | :--- |
+| ABC Score máximo | 28.5 | 8.2 |
+| Cobertura dos testes | 82.82% (Global) | 100% (Local) |
+| Métodos documentados | 0 | 31 |
 # Ferramentas Utilizadas
 
 | Ferramenta | Finalidade |
